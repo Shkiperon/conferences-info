@@ -1,210 +1,253 @@
-# OpenSIPS 3.5 информация по релизу
+# OpenSIPS 3.6 информация по релизу
 
-[Обзор разработчиков по изменениям](https://www.opensips.org/About/Version-Overview-3-5-0)
+[Обзор разработчиков по изменениям](https://www.opensips.org/About/Version-Overview-3-6-0)
 
-[Список нововведений в релизе](https://www.opensips.org/About/Version-3-5-0)
-
----
-
-# Реализация IMS в OpenSIPS
-
-[Заметки рабочей группы на этапе разработки](https://github.com/OpenSIPS/opensips/wiki/IMS-OpenSIPS-Working-Group)
-
-[Diameter в режиме сервера для IMS потоков](https://blog.opensips.org/2024/03/07/diameter-server-support-for-ims-flows-in-opensips-3-5/)
-
-[Построение S-CSCF (Serving – Call Session Control Function) компонента](https://blog.opensips.org/2024/03/21/build-an-ims-using-opensips-3-5-s-cscf-part-1/)
-
-[Поддержка HTTP/2 сервера](https://blog.opensips.org/2024/03/27/http-2-server-support-for-next-generation-services-in-opensips-3-5/)
-
-[Публикация IEEE Computer Society на тему серверов приложений IMS](https://www.hit.bme.hu/~jakab/edu/litr/SDP_IMS/IMS_AppSrv_04510880.pdf)
-
-[Статья о протоколах VoLTE интерфейсов в IMS стеке](https://www.telecomtutorial.info/post/volte-interfaces-protocols-ims-stack)
-
-[Описание потоков VoNR звонков](https://telcomaglobal.com/p/vonr-call-flow)
-
-[Описание falllback-а 5G (VoNR) звонков на режим 4G](https://blog.3g4g.co.uk/2020/02/eps-fallback-expected-in-5g-standalone.html)
-
-[Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=g_cfiZXBiCo&t=0s) и [презентация](https://docs.google.com/presentation/d/1XHxT_mP5tgdsM2yXMjqtxwRdqibj4m5DTQe5o33EgsE) доклада по обновлениям OpenSIPS
-
-[Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=g_cfiZXBiCo&t=8780s) и [презентация](https://www.opensips.org/events/Summit-2024Valencia/assets/presentations/OpenSIPS_Summit_2024_Giovanni_Maruzzeli_5G_and_IMS_what_why_how.pdf) доклада с описанием структуры работы IMS и экспериментов с применением IMS компонентов OpenSIPS и Kamailio
-
-[Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=g_cfiZXBiCo&t=10680s) и [презентация](https://docs.google.com/presentation/d/1USfqYfz0kxbLs1VOEzh9cRT95jKlA2HMYi-WMo3Hg3s) доклада по деталям реализации CSCF компонентов IMS с применением модулей OpenSIPS
+[Список нововведений в релизе](https://www.opensips.org/About/Version-3-6-0)
 
 ---
 
-# Документация по новым модулям
+# Доклады с OpenSIPS Summit 2025
 
-## auth_aka
+[Видео со ссылкой на тайм-код](https://www.youtube.com/live/BimugFuwwTk?t=370s) и [презентация](https://docs.google.com/presentation/d/1AREQOOWoVr7Nnb9deHKOl3iW2BTgTqUVAmbvVkxxT9Q) доклада по обновлениям OpenSIPS
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/auth_aka.html)
+[Видео со ссылкой на тайм-код](https://www.youtube.com/live/BimugFuwwTk?t=8575s) и [презентация](https://opensips.org/events/Summit-2025Amsterdam/assets/presentations/OpenSIPS_Summit_2025_Sandro_Gauci_OpenSIPS_Configuration_Security.pdf) доклада с обсуждением вопросов безопасности инсталяций OpenSIPS
 
-## aka_av_diameter
+[Видео со ссылкой на тайм-код](https://www.youtube.com/live/BimugFuwwTk?t=10660s) и [презентация](https://docs.google.com/presentation/d/1QT7PeQpw65owolumZmGyVP-y5jtnbWH_AuomOzkZrY4) доклада по статусу проектов OpenSIPS Community Edition
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/aka_av_diameter.html)
+[Видео со ссылкой на тайм-код](https://www.youtube.com/live/lN96vOjhhhI?t=26100s) и [презентация](https://docs.google.com/presentation/d/1lsvorh_5U42vIx-vuTOGnsPgYwZV4LUXr7AKkgD1FRE/) доклада по возможностям функций структурированной работы с SDP параметрами
 
-## http2d
+[Видео со ссылкой на тайм-код](https://www.youtube.com/live/lN96vOjhhhI?t=27605s) и [презентация](https://opensips.org/events/Summit-2025Amsterdam/assets/presentations/OpenSIPS_Summit_2025_Norman_Brandinger_Networking_Enhacements_for_3_6.pdf) доклада описывающим улучшения dispatcher-а и появившихся способов оптимизации работы с базами данных и RtpEngine
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/http2d.html)
+---
 
-## proto_ipsec
+# Документация по новым модулям и core-функционалу
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/proto_ipsec.html)
+## Core-переменная $sdp
 
-## launch_darkly
+[Статья в блоге](https://blog.opensips.org/2025/05/13/sip-sockets-management-at-runtime-in-opensips-3-6/)
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/launch_darkly.html)
+## Core-переменная $msg и связанные с его появлением обновления модуля tm
 
-[Статья в блоге](https://blog.opensips.org/2024/03/04/launchdarkly-integration-with-opensips-3-5/)
+[Статья в блоге](https://blog.opensips.org/2025/05/19/unified-branches-or-sip-branches-before-and-after-sip-relaying/)
 
-## mqueue
+## cachedb_dynamodb
 
-[Документация модуля](https://opensips.org/html/docs/modules/3.5.x/mqueue.html)
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/cachedb_dynamodb)
 
-## presence_reginfo
+## config
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/presence_reginfo.html)
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/config)
 
-## pua_reginfo
+## event_sqs
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/pua_reginfo.html)
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/event_sqs)
 
-## sqlops (замена avpops)
+## janus
 
-[Документация модуля](https://opensips.org/docs/modules/3.5.x/sqlops.html)
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/janus)
 
-[Статья в блоге](https://blog.opensips.org/2024/03/13/the-sql-support-reloaded/)
+## rtp.io
+
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/rtp.io)
+
+## sockets_mgm
+
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/sockets_mgm)
+
+[Статья в блоге](https://blog.opensips.org/2025/05/13/sip-sockets-management-at-runtime-in-opensips-3-6/)
+
+## trie
+
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/trie)
+
+## example
+
+[Документация модуля](https://opensips.org/docs/modules/3.6.x/example)
 
 ---
 
 # Обновления по ранее существовавшим модулям
 
-## aaa_diameter
+## aka_av_diameter
 
-Новая функция [dm_send_request()](https://opensips.org/docs/modules/3.5.x/aaa_diameter.html#afunc_dm_send_request)
+Новый параметр модуля [server_uri](https://opensips.org/docs/modules/3.6.x/aka_av_diameter.html#param_server_uri)
 
-[Реализация Diameter-сервера](https://opensips.org/docs/modules/3.5.x/aaa_diameter.html#diameter_server)
+## auth_aka
 
-## avpops
-
-Поддержка прекращена. Вместо него создан модуль [sqlops](https://opensips.org/docs/modules/3.5.x/sqlops.html)
+Добавлена поддержка SIP Digest авторизации с алгоритмом MD5
 
 ## b2b_entities
 
-Переделана обработка транзакций для соответствия RFC 3261 (секция 14.2)
+У функции [ua_session_server_init()](https://opensips.org/docs/modules/3.6.x/b2b_entities.html#func_ua_session_server_init) добавился параметр для дополнительной информации, которую можно поймать в событии [E_UA_SESSION](https://opensips.org/docs/modules/3.6.x/b2b_entities.html#event_E_UA_SESSION)
 
-## b2b_logic
+## cachedb_cassandra
 
-Добавлен флаг late_bye в функцию [b2b_bridge_request()](https://opensips.org/docs/modules/3.5.x/b2b_logic.html#func_b2b_bridge_request) и его обработка параметром модуля [old_entity_term_delay](https://opensips.org/docs/modules/3.5.x/b2b_logic.html#param_old_entity_term_delay)
+Добавлена возможность авторизации подключения к БД
 
-## cachedb_local
+## cachedb_couchbase
 
-Новая MI функция [cache_fetch_chunk()](https://opensips.org/html/docs/modules/3.5.x/cachedb_local.html#mi_cache_fetch_chunk)
+Добавлена поддержка API v3, а поддержка API v2.3 прекращена
+
+## cachedb_redis
+
+Добавлена поддержка RedisJSON и RedisSearch функционала для реализации кластеризации контактов, которая раньше была доступна только с MongoDB и Cassandra. Также добавлена первичная поддержка MOVED
 
 ## clusterer
 
-Новый параметр модуля [enable_rerouting](https://opensips.org/docs/modules/3.5.x/clusterer.html#param_enable_rerouting)
+У функции [cluster_broadcast_req()](https://opensips.org/docs/modules/3.6.x/clusterer.html#func_cluster_broadcast_req) добавлена возможность отправлять запросы в том числе на себя как ноду, а не только на соседей
 
-## db_text
+## db_mysql
 
-Новый параметр модуля [buffer_size](https://opensips.org/docs/modules/3.5.x/db_text#param_buffer_size)
+Добавлена возможность подключения через unix-сокеты, а также конфигурировать TLS-опции подключения
+
+## db_sqlite
+
+Новые параметры модуля [busy_timeout](https://opensips.org/html/docs/modules/3.6.x/db_sqlite.html#param_busy_timeout) и [exec_pragma](https://opensips.org/html/docs/modules/3.6.x/db_sqlite.html#param_exec_pragma)
 
 ## dialog
 
-Функцию [get_profile_size()](https://opensips.org/html/docs/modules/3.5.x/dialog.html#func_get_profile_size) теперь можно использовать в любых видах route-ов
+- Имя для переменной $dlg_val теперь может быть задано через переменную
+- Добавлены функция скрипта [dlg_inc_seq()](https://opensips.org/docs/modules/3.6.x/dialog.html#func_dlg_inc_cseq)
+- Продублированы в MI часть функции [set_dlg_profile()](https://opensips.org/docs/modules/3.6.x/dialog.html#set_dlg_profile_mi) и [unset_dlg_profile()](https://opensips.org/docs/modules/3.6.x/dialog.html#unset_dlg_profile_mi)
 
 ## dispatcher
 
-Параметры ping_from, ping_method и persistent_state теперь можно настраивать отдельно для каждой [партиции](https://opensips.org/docs/modules/3.5.x/dispatcher.html#param_partition)
+Конфигурационная опция ping_sock теперь доступна для каждой партиции в отдельности.
 
-## drouting
+## domain
 
-Новый параметр модуля [generate_data_checksum](https://opensips.org/html/docs/modules/3.5.x/drouting.html#param_generate_data_checksum)
+Добавлена поддержка субдоменов
 
-## event_rabbitmq
+## dns_cache
 
-Новый параметр модуля [timeout](https://opensips.org/html/docs/modules/3.5.x/event_rabbitmq.html#param_timeout)
+Добавлен параметр модуля позволяющий задать пороговое значение DNS TTL [min_ttl](https://opensips.org/html/docs/modules/3.6.x/dns_cache.html#param_min_ttl), меньше которого срабатывает кэширование.
 
-## freeswitch
+## event_ﬂatstore
 
-Улучшения взаимодействия с ESL сокетом сервиса
+- Добавлены параметры модуля для настройки ротации файлов [rotate_period](https://opensips.org/docs/modules/3.6.x/event_flatstore.html#param_rotate_period), [rotate_count](https://opensips.org/docs/modules/3.6.x/event_flatstore.html#param_rotate_count) и [rotate_size](https://opensips.org/docs/modules/3.6.x/event_flatstore.html#param_rotate_size)
+- Добавлен параметр модуля [escape_delimiter](https://opensips.org/docs/modules/3.6.x/event_flatstore.html#param_escape_delimiter) для подмены разделителя `delimiter` в полях данных
+- Добавлен параметр модуля [suffix](https://opensips.org/docs/modules/3.6.x/event_flatstore.html#param_suffix) для указания суффикса файлов
+- Добавлено событие [E_FLATSTORE_ROTATION](https://opensips.org/docs/modules/3.6.x/event_flatstore.html#event_E_FLATSTORE_ROTATION) срабатывающее при ротации файлов
+
+## fraud_detection
+
+В события модуля пробрасывается profile id
 
 ## httpd
 
-Новый параметр модуля [conn_timeout](https://opensips.org/html/docs/modules/3.5.x/httpd.html#param_conn_timeout)
+Новый параметр модуля [receive_buf_size](https://opensips.org/docs/modules/3.6.x/httpd.html#param_receive_buf_size)
 
-## presence
+## json
 
-Новый параметр модуля [cluster_be_active_shtag](https://opensips.org/html/docs/modules/3.5.x/presence.html#param_cluster_be_active_shtag)
+- Новый параметр модуля [enable_long_quoting](https://opensips.org/docs/modules/3.6.x/json.html#param_enable_long_quoting) для поддержки 64-битных чисел
+- Новая функция [json_merge()](https://opensips.org/docs/modules/3.6.x/json.html#func_json_merge) для слияния 2 json-ов
+
+## media_exchange
+
+У функций `media_fork_*()` добавлен параметр `instance` для запуска разных потоков и раздельного управления ими
+
+## mqueue
+
+MI функция `mq_fetch` теперь опционально принимает параметр `limit` для получения больше одной пары "ключ-значение"
+
+## permissions
+
+- Убран лимит в 128 подсетей
+- Улучшения производительности в поиске
+- Обратная совместимость входа/выхода MI функций
 
 ## prometheus
 
-Функцию [get_profile_size()](https://opensips.org/html/docs/modules/3.5.x/dialog.html#func_get_profile_size) теперь можно использовать в любых видах route-ов
+- Новая функция [prometheus_declare_stat()](https://opensips.org/docs/modules/3.6.x/prometheus#func_prometheus_declare_stat)
+- Новая функция [prometheus_push_stat()](https://opensips.org/docs/modules/3.6.x/prometheus#func_prometheus_push_stat)
 
 ## proto_hep
 
-Добавлена поддержка TLS в качестве транспортного протокола к HEP-серверу
+Новые параметры модуля для управления взаимодействием с HEP сервером [hep_retry_cooldown](https://opensips.org/docs/modules/3.6.x/proto_hep.html#param_hep_retry_cooldown) и [hep_max_retries](https://opensips.org/docs/modules/3.6.x/proto_hep.html#param_hep_max_retries)
 
-## rabbitmq
+## ratelimit
 
-Новые параметры модуля [timeout](https://opensips.org/html/docs/modules/3.5.x/rabbitmq.html#param_timeout) и [connect_timeout](https://opensips.org/html/docs/modules/3.5.x/rabbitmq.html#param_connect_timeout)
-
-## regex
-
-Новые MI функции [regex_match](https://opensips.org/html/docs/modules/3.5.x/regex.html#mi_regex_match) и [regex_match_group](https://opensips.org/html/docs/modules/3.5.x/regex.html#mi_regex_match_group)
+- Новая функция [rl_values()](https://opensips.org/docs/modules/3.6.x/ratelimit#func_rl_values)
+- Оптимизация механизма репликации
 
 ## registrar
 
-Функция [remove()](https://opensips.org/html/docs/modules/3.5.x/registrar.html#func_remove) теперь может принимать в качестве параметра bflag, чтобы отфильтровать удаляемые записи
+Переделано взаимодействие с [attr_avp](https://opensips.org/html/docs/modules/3.6.x/registrar.html#param_attr_avp) для `save()` и `lookup()` функций
 
-## sipmsgops
+## rtp_relay
 
-Новая функция [append_body_to_reply()](https://opensips.org/html/docs/modules/3.5.x/sipmsgops.html#func_append_body_to_reply)
+Добавлена возможность выполнения отдельных route-ов при offer, answer и delete операциях
 
-Новая функция [sip_to_json()](https://opensips.org/html/docs/modules/3.5.x/sipmsgops.html#func_sip_to_json)
+## rtpengine
+
+- Добавлена поддержка `async()` для `rtpengine_offer()`, `rtpengine_answer()` и `rtpengine_delete()`
+- Параметр `sock_var` стало возможно использовать как входной
+- Функция `rtpengine_stop_media()` теперь может в доп.параметре возвращать позицию проигрывания
+- Новый параметр модуля [ping_enabled](https://opensips.org/docs/modules/3.6.x/rtpengine#param_rtpengine_ping_enabled)
+- Новый параметр модуля [extra_failover_error](https://opensips.org/docs/modules/3.6.x/rtpengine#param_extra_failover_error)
+- Новая функция [rtpengine_pause_recording()](https://opensips.org/docs/modules/3.6.x/rtpengine#func_rtpengine_pause_recording)
+- В MI функции [rtpengine_enable](https://opensips.org/docs/modules/3.6.x/rtpengine#mi_rtpengine_enable) добавлена опция включения пробинга
+- В событии [E_RTPENGINE_STATUS](https://opensips.org/docs/modules/3.6.x/rtpengine.html#event_E_RTPENGINE_STATUS) добавлен параметр `set`
+
+## rtpproxy
+
+В MI функции [rtpproxy_enable](https://opensips.org/docs/modules/3.6.x/rtpproxy#mi_rtpproxy_enable) добавлена опция включения пробинга
 
 ## siprec
 
-Новая переменная [$siprec](https://opensips.org/html/docs/modules/3.5.x/siprec#pv_siprec)
-
-## stir_shaken
-
-Новая функция [stir_shaken_disengagement()](https://opensips.org/docs/modules/3.5.x/stir_shaken.html#stir_shaken_disengagement)
-
-Новый параметр модуля [e164_max_length](https://opensips.org/docs/modules/3.5.x/stir_shaken.html#param_e164_max_length)
+- Новые события модуля [E_SIPREC_START](https://opensips.org/docs/modules/3.6.x/siprec#event_E_SIPREC_START) и [E_SIPREC_STOP](https://opensips.org/docs/modules/3.6.x/siprec#event_E_SIPREC_STOP)
+- Новая функция [siprec_send_indialog()](https://opensips.org/docs/modules/3.6.x/siprec#func_siprec_send_indialog) для отправки SRS сообщений на сервер из скрипта
+- В функциях добавлен доп.параметр `instance` для запуска и управления несколькими потоками записи в SRS сервер
 
 ## sql_cacher
 
-Тип DOUBLE теперь отдается как строка
+Новая функция [sql_cache_dump](https://opensips.org/docs/modules/3.6.x/sql_cacher.html#func_sql_cache_dump)
 
-Новый параметр модуля [bigint_to_str](https://opensips.org/html/docs/modules/3.5.x/sql_cacher.html#param_bigint_to_str)
+## stir_shaken
+
+Улучшена детализация по SIP ошибкам
 
 ## tm
 
-Новая переменная [$T_branch_last_reply_code](https://opensips.org/html/docs/modules/3.5.x/tm.html#pv_T_branch_last_reply_code)
+- Новый набор переменных `$tm.branch.*` для взаимодействия с бранчами
+- Новая функция [t_get_branch_idx_by_attr()](https://opensips.org/html/docs/modules/3.6.x/tm.html#func_t_get_branch_idx_by_attr) для поиска индекса в других бранчах транзакции
+- В onreply раутах добавлена поддержка `async()`
 
-Новые параметры модуля [local_request_route](https://opensips.org/html/docs/modules/3.5.x/tm.html#param_local_request_route) и [local_reply_route](https://opensips.org/html/docs/modules/3.5.x/tm.html#param_local_reply_route)
+## topology_hiding
 
-## uac
-
-Новая функция [uac_inc_cseq()](https://opensips.org/html/docs/modules/3.5.x/uac.html#func_uac_inc_cseq)
+В функции [topology_hiding](https://opensips.org/docs/modules/3.6.x/topology_hiding#func_topology_hiding) добавлена возможность явно задать username в контакте звоныщего, вызываемого или обоих сразу
 
 ## uac_registrant
 
-Новый параметр модуля [failure_retry_interval](https://opensips.org/html/docs/modules/3.5.x/uac_registrant.html#param_failure_retry_interval)
+В MI функции [reg_list](https://opensips.org/docs/modules/3.6.x/uac_registrant#mi_reg_list) добавлена информация о сокете в выводе
 
-Новая MI функция [reg_force_register()](https://opensips.org/html/docs/modules/3.5.x/uac_registrant.html#mi_reg_force_register)
+## uuid
 
-## usrloc
-
-Новые функции [ul_add_key()](https://opensips.org/docs/modules/3.5.x/usrloc.html#func_ul_add_key), [ul_get_key()](https://opensips.org/docs/modules/3.5.x/usrloc.html#func_ul_get_key) и [ul_del_key()](https://opensips.org/docs/modules/3.5.x/usrloc.html#func_ul_del_key)
+Добавлена поддержка генерации UUIDv7
 
 ---
 
-# Ссылки на миграционные заметки, ChangeLog и коммиты на GitHub
+# Ссылки на миграционные заметки и коммиты на GitHub
 
-[Заметки разработчиков по миграции с версии 3.4 на 3.5](https://www.opensips.org/Documentation/Migration-3-4-0-to-3-5-0)
+[Заметки разработчиков по миграции с версии 3.5 на 3.6](https://www.opensips.org/Documentation/Migration-3-5-0-to-3-6-0)
 
-[ChangeLog 3.5.0 - 3.5.1](https://opensips.org/pub/opensips/3.5.1/ChangeLog)
+[Коммиты на момент релиза](https://github.com/OpenSIPS/opensips/commits/3.6.0)
 
-[Коммиты на момент релиза](https://github.com/OpenSIPS/opensips/commits/3.5.0)
+---
+
+# Дополнительные материалы
+
+[Обновленная инструкция по траблшутингу скриптов OpenSIPS](https://blog.opensips.org/2025/03/20/troubleshooting-the-opensips-routing-logic/)
+
+## Ссылки на pull request-ы
+
+- [#3457](https://github.com/OpenSIPS/opensips/pull/3457)
+- [#3678](https://github.com/OpenSIPS/opensips/pull/3678)
+
+## Ссылки на issue
+
+- [#3542](https://github.com/OpenSIPS/opensips/issues/3542)
+- [#3558](https://github.com/OpenSIPS/opensips/issues/3558)
+- [#3562](https://github.com/OpenSIPS/opensips/issues/3562)
+- [#3679](https://github.com/OpenSIPS/opensips/issues/3679)
 
