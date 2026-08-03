@@ -14,12 +14,18 @@
 
 [Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=o2ePLC7r23Y&t=4462s) и [презентация](https://docs.google.com/presentation/d/1Tns6VgWclhwdqabnIisWDTtgvO7Fw-Y6LOBJi4lV0G4) доклада с описанием технических обновлений OpenSIPS 4.0 ч.2
 
-[Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=o2ePLC7r23Y&t=12593s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Vlad_Paiu_OpenSIPS_Opentelemetry.pdf) доклада про использование OTLP 
+[Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=o2ePLC7r23Y&t=12593s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Vlad_Paiu_OpenSIPS_Opentelemetry.pdf) доклада про использование OTLP
+
 [Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=o2ePLC7r23Y&t=19953s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Alex_Goulis_A_Co-Pilot_for_OpenSIPS_Operators.pdf) доклада про OpenSIPS MCP
+
 [Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=o2ePLC7r23Y&t=9097s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Flavio_Goncalves_Troubleshooting_SIP_like_a_PRO.pdf) доклада об отладках с применением ИИ
+
 [Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=CsGf0fudVXE&t=2868s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Nuno_Ferreira_Lightweight_Powerful_Testing_with_BATS.pdf) доклада про Bash автотечстирование OpenSIPS-а
+
 [Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=o2ePLC7r23Y&t=10940s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Giovanni_Maruzzelli_and_Rocco_Manz_Statistics_and_Visualizations_for_OpenSIPS_traffic.pdf) доклада о мониторинге аномалий с использованием PromQL
+
 [Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=CsGf0fudVXE&t=25972s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Pete_Kelly_Continuous_Delivery_for_SIP_Infrastructure-Running_OpenSIPS_Like_Real_Software.pdf) доклада о CI/CD для OpenSIPS
+
 [Видео со ссылкой на тайм-код](https://www.youtube.com/watch?v=CsGf0fudVXE&t=24427s) и [презентация](https://summit.opensips.org/assets/presentations/OpenSIPS_Summit_2026_Sagar_Malam_6G_Signalling_Infrastructure_Using_OpenSIPS.pdf) доклада о 6G сетях на базе OpenSIPS
 
 ---
@@ -28,21 +34,21 @@
 
 ## Core-переменная $proxy_protocol
 
-[Статья в блоге](https://blog.opensips.org/2026/02/24/proxy-protocol-support-in-opensips-4-0/)
-[Документация](https://docs.opensips.org/manual/4-0/script-corevar/#proxy_protocol)
+[Статья в блоге](https://blog.opensips.org/2026/02/24/proxy-protocol-support-in-opensips-4-0/)  
+[Документация](https://docs.opensips.org/manual/4-0/script-corevar/#proxy_protocol)  
 
 ## Core-поддержка bond-сокетов
 
-[Статья в блоге](https://blog.opensips.org/2026/03/11/bond-sockets-in-opensips-4-0/) (есть ошибки по тексту)
-[Документация](https://docs.opensips.org/manual/4-0/script-coreparameters/#socket_bond)
+[Статья в блоге](https://blog.opensips.org/2026/03/11/bond-sockets-in-opensips-4-0/) (есть ошибки по тексту)  
+[Документация](https://docs.opensips.org/manual/4-0/script-coreparameters/#socket_bond)  
 
 ## auth_web3
 
-[Документация модуля](https://docs.opensips.org/modules/4-0/auth_web3/)
+[Документация модуля](https://docs.opensips.org/modules/4-0/auth_web3/)  
 
 ## opentelemetry
 
-[Документация модуля](https://docs.opensips.org/modules/4-0/opentelemetry/)
+[Документация модуля](https://docs.opensips.org/modules/4-0/opentelemetry/)  
 
 ---
 
